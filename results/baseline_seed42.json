@@ -1,0 +1,5519 @@
+{
+  "stage": 4,
+  "scope": "baseline autonomous agents with full position information",
+  "python_version": "3.10.7",
+  "source_sha256": {
+    "environment.py": "da0ee3c8d3d02cc41c861975690881e8c81edece7e31bab03e50c7dcaec5ab66",
+    "pathfinding.py": "380782cfe47b1b044425ca12516edcae50cfe461c87d07518a8ba642acaef53f",
+    "agents.py": "35eb887d6b649c107d18724f779888925f9e86d0e2f7156002ce8519e4e23f34",
+    "perception.py": "61e46f53d1a96d78f6f707f37c4cd40619bab4d3e2864e19e9a539aaf1f59582",
+    "decisions.py": "dc7adf8c207f2c139e8291027aac6cd6d927f9b5576f558577891f8ca5fbc767",
+    "simulation.py": "34317b28a751f17b40c290ed68e30a1b028f7109ded33b1249e38de7592d201f",
+    "main.py": "4627dd6a9e5457eae8ae2618a6a0d692130bfea55e64c8bccb3af33b29e954d8"
+  },
+  "world": {
+    "width": 30,
+    "height": 30,
+    "walls": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        0,
+        13
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        0,
+        15
+      ],
+      [
+        0,
+        16
+      ],
+      [
+        0,
+        17
+      ],
+      [
+        0,
+        18
+      ],
+      [
+        0,
+        19
+      ],
+      [
+        0,
+        20
+      ],
+      [
+        0,
+        21
+      ],
+      [
+        0,
+        22
+      ],
+      [
+        0,
+        23
+      ],
+      [
+        0,
+        24
+      ],
+      [
+        0,
+        25
+      ],
+      [
+        0,
+        26
+      ],
+      [
+        0,
+        27
+      ],
+      [
+        0,
+        28
+      ],
+      [
+        0,
+        29
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        29
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        16
+      ],
+      [
+        2,
+        29
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        16
+      ],
+      [
+        3,
+        29
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        16
+      ],
+      [
+        4,
+        29
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        16
+      ],
+      [
+        5,
+        29
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        29
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        7,
+        16
+      ],
+      [
+        7,
+        29
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        8,
+        16
+      ],
+      [
+        8,
+        29
+      ],
+      [
+        9,
+        0
+      ],
+      [
+        9,
+        16
+      ],
+      [
+        9,
+        29
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        10,
+        3
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        10,
+        5
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        10,
+        7
+      ],
+      [
+        10,
+        9
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        12
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        10,
+        14
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        10,
+        16
+      ],
+      [
+        10,
+        17
+      ],
+      [
+        10,
+        18
+      ],
+      [
+        10,
+        20
+      ],
+      [
+        10,
+        21
+      ],
+      [
+        10,
+        22
+      ],
+      [
+        10,
+        23
+      ],
+      [
+        10,
+        29
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        11,
+        16
+      ],
+      [
+        11,
+        29
+      ],
+      [
+        12,
+        0
+      ],
+      [
+        12,
+        16
+      ],
+      [
+        12,
+        29
+      ],
+      [
+        13,
+        0
+      ],
+      [
+        13,
+        16
+      ],
+      [
+        13,
+        29
+      ],
+      [
+        14,
+        0
+      ],
+      [
+        14,
+        29
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        29
+      ],
+      [
+        16,
+        0
+      ],
+      [
+        16,
+        16
+      ],
+      [
+        16,
+        29
+      ],
+      [
+        17,
+        0
+      ],
+      [
+        17,
+        16
+      ],
+      [
+        17,
+        29
+      ],
+      [
+        18,
+        0
+      ],
+      [
+        18,
+        29
+      ],
+      [
+        19,
+        0
+      ],
+      [
+        19,
+        29
+      ],
+      [
+        20,
+        0
+      ],
+      [
+        20,
+        6
+      ],
+      [
+        20,
+        7
+      ],
+      [
+        20,
+        8
+      ],
+      [
+        20,
+        9
+      ],
+      [
+        20,
+        10
+      ],
+      [
+        20,
+        11
+      ],
+      [
+        20,
+        12
+      ],
+      [
+        20,
+        13
+      ],
+      [
+        20,
+        15
+      ],
+      [
+        20,
+        16
+      ],
+      [
+        20,
+        17
+      ],
+      [
+        20,
+        18
+      ],
+      [
+        20,
+        19
+      ],
+      [
+        20,
+        20
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        20,
+        22
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        20,
+        24
+      ],
+      [
+        20,
+        26
+      ],
+      [
+        20,
+        27
+      ],
+      [
+        20,
+        28
+      ],
+      [
+        20,
+        29
+      ],
+      [
+        21,
+        0
+      ],
+      [
+        21,
+        29
+      ],
+      [
+        22,
+        0
+      ],
+      [
+        22,
+        29
+      ],
+      [
+        23,
+        0
+      ],
+      [
+        23,
+        29
+      ],
+      [
+        24,
+        0
+      ],
+      [
+        24,
+        29
+      ],
+      [
+        25,
+        0
+      ],
+      [
+        25,
+        29
+      ],
+      [
+        26,
+        0
+      ],
+      [
+        26,
+        29
+      ],
+      [
+        27,
+        0
+      ],
+      [
+        27,
+        29
+      ],
+      [
+        28,
+        0
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        29,
+        0
+      ],
+      [
+        29,
+        1
+      ],
+      [
+        29,
+        2
+      ],
+      [
+        29,
+        3
+      ],
+      [
+        29,
+        4
+      ],
+      [
+        29,
+        5
+      ],
+      [
+        29,
+        6
+      ],
+      [
+        29,
+        7
+      ],
+      [
+        29,
+        8
+      ],
+      [
+        29,
+        9
+      ],
+      [
+        29,
+        10
+      ],
+      [
+        29,
+        11
+      ],
+      [
+        29,
+        12
+      ],
+      [
+        29,
+        13
+      ],
+      [
+        29,
+        14
+      ],
+      [
+        29,
+        15
+      ],
+      [
+        29,
+        16
+      ],
+      [
+        29,
+        17
+      ],
+      [
+        29,
+        18
+      ],
+      [
+        29,
+        19
+      ],
+      [
+        29,
+        20
+      ],
+      [
+        29,
+        21
+      ],
+      [
+        29,
+        22
+      ],
+      [
+        29,
+        23
+      ],
+      [
+        29,
+        24
+      ],
+      [
+        29,
+        25
+      ],
+      [
+        29,
+        26
+      ],
+      [
+        29,
+        27
+      ],
+      [
+        29,
+        28
+      ],
+      [
+        29,
+        29
+      ]
+    ],
+    "hazards": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        19
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        25
+      ],
+      [
+        4,
+        14
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        21
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        11
+      ],
+      [
+        8,
+        14
+      ],
+      [
+        10,
+        26
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        11,
+        9
+      ],
+      [
+        12,
+        4
+      ],
+      [
+        12,
+        6
+      ],
+      [
+        12,
+        23
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        14,
+        9
+      ],
+      [
+        14,
+        24
+      ],
+      [
+        15,
+        10
+      ],
+      [
+        15,
+        24
+      ],
+      [
+        16,
+        9
+      ],
+      [
+        17,
+        4
+      ],
+      [
+        17,
+        28
+      ],
+      [
+        18,
+        4
+      ],
+      [
+        19,
+        9
+      ],
+      [
+        21,
+        2
+      ],
+      [
+        21,
+        8
+      ],
+      [
+        21,
+        11
+      ],
+      [
+        22,
+        4
+      ],
+      [
+        22,
+        26
+      ],
+      [
+        22,
+        27
+      ],
+      [
+        22,
+        28
+      ],
+      [
+        23,
+        22
+      ],
+      [
+        24,
+        11
+      ],
+      [
+        24,
+        15
+      ],
+      [
+        25,
+        17
+      ],
+      [
+        27,
+        1
+      ],
+      [
+        28,
+        4
+      ],
+      [
+        28,
+        14
+      ],
+      [
+        28,
+        17
+      ],
+      [
+        28,
+        24
+      ]
+    ],
+    "safe_zone": [
+      27,
+      27
+    ]
+  },
+  "summary": {
+    "seed": 42,
+    "config": {
+      "max_steps": 300,
+      "move_cost": 1,
+      "attack_cost": 4,
+      "recovery": 4,
+      "hazard_damage": 6,
+      "guard_distance": 5,
+      "evade_distance": 3,
+      "policy": "baseline",
+      "guardian_strategy": "intercept",
+      "route_strategy": "threat_aware",
+      "detection_range": 8,
+      "memory_steps": 6,
+      "line_of_sight": true,
+      "threat_radius": 4,
+      "threat_weight": 4,
+      "state_bonus": 2
+    },
+    "step": 34,
+    "outcome": "adversary_eliminated",
+    "agents": {
+      "john": {
+        "key": "john",
+        "position": [
+          6,
+          17
+        ],
+        "health": 100,
+        "max_health": 100,
+        "energy": 3,
+        "max_energy": 16,
+        "attack_damage": 0,
+        "state": "escape",
+        "reason": "Follow a hazard-aware route to safety",
+        "distance": 29,
+        "damage_taken": 0,
+        "attacks": 0
+      },
+      "t800": {
+        "key": "t800",
+        "position": [
+          8,
+          10
+        ],
+        "health": 60,
+        "max_health": 120,
+        "energy": 2,
+        "max_energy": 20,
+        "attack_damage": 18,
+        "state": "engage",
+        "reason": "Attack adjacent T-1000",
+        "distance": 19,
+        "damage_taken": 60,
+        "attacks": 5
+      },
+      "t1000": {
+        "key": "t1000",
+        "position": [
+          9,
+          10
+        ],
+        "health": 0,
+        "max_health": 100,
+        "energy": 1,
+        "max_energy": 20,
+        "attack_damage": 12,
+        "state": "eliminated",
+        "reason": "Eliminated by combat",
+        "distance": 23,
+        "damage_taken": 100,
+        "attacks": 5
+      }
+    }
+  },
+  "history": [
+    {
+      "step": 0,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            2,
+            2
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 16,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "ready",
+          "reason": "Waiting for the first step",
+          "distance": 0,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            3,
+            2
+          ],
+          "health": 120,
+          "max_health": 120,
+          "energy": 20,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "ready",
+          "reason": "Waiting for the first step",
+          "distance": 0,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            26,
+            4
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 20,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "ready",
+          "reason": "Waiting for the first step",
+          "distance": 0,
+          "damage_taken": 0,
+          "attacks": 0
+        }
+      }
+    },
+    {
+      "step": 1,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            2,
+            3
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 15,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "escape",
+          "reason": "Follow a hazard-aware route to safety",
+          "distance": 1,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            3,
+            2
+          ],
+          "health": 120,
+          "max_health": 120,
+          "energy": 20,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "guard",
+          "reason": "Already in position",
+          "distance": 0,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            25,
+            4
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 19,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "pursue",
+          "reason": "Approach John for a melee attack",
+          "distance": 1,
+          "damage_taken": 0,
+          "attacks": 0
+        }
+      }
+    },
+    {
+      "step": 2,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            2,
+            3
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 15,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "escape",
+          "reason": "Follow a hazard-aware route to safety",
+          "distance": 1,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            3,
+            3
+          ],
+          "health": 120,
+          "max_health": 120,
+          "energy": 19,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "follow",
+          "reason": "Stay beside John",
+          "distance": 1,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            24,
+            4
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 18,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "pursue",
+          "reason": "Approach John for a melee attack",
+          "distance": 2,
+          "damage_taken": 0,
+          "attacks": 0
+        }
+      }
+    },
+    {
+      "step": 3,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            2,
+            4
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 14,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "escape",
+          "reason": "Follow a hazard-aware route to safety",
+          "distance": 2,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            3,
+            3
+          ],
+          "health": 120,
+          "max_health": 120,
+          "energy": 20,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "guard",
+          "reason": "Already in position",
+          "distance": 1,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            23,
+            4
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 17,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "pursue",
+          "reason": "Approach John for a melee attack",
+          "distance": 3,
+          "damage_taken": 0,
+          "attacks": 0
+        }
+      }
+    },
+    {
+      "step": 4,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            3,
+            4
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 13,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "escape",
+          "reason": "Follow a hazard-aware route to safety",
+          "distance": 3,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            3,
+            3
+          ],
+          "health": 120,
+          "max_health": 120,
+          "energy": 20,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "follow",
+          "reason": "Stay beside John",
+          "distance": 1,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            22,
+            4
+          ],
+          "health": 94,
+          "max_health": 100,
+          "energy": 16,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "pursue",
+          "reason": "Approach John for a melee attack",
+          "distance": 4,
+          "damage_taken": 6,
+          "attacks": 0
+        }
+      }
+    },
+    {
+      "step": 5,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            4,
+            4
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 12,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "escape",
+          "reason": "Follow a hazard-aware route to safety",
+          "distance": 4,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            3,
+            3
+          ],
+          "health": 120,
+          "max_health": 120,
+          "energy": 20,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "guard",
+          "reason": "Already in position",
+          "distance": 1,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            21,
+            4
+          ],
+          "health": 94,
+          "max_health": 100,
+          "energy": 15,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "pursue",
+          "reason": "Approach John for a melee attack",
+          "distance": 5,
+          "damage_taken": 6,
+          "attacks": 0
+        }
+      }
+    },
+    {
+      "step": 6,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            5,
+            4
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 11,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "escape",
+          "reason": "Follow a hazard-aware route to safety",
+          "distance": 5,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            3,
+            4
+          ],
+          "health": 120,
+          "max_health": 120,
+          "energy": 19,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "follow",
+          "reason": "Stay beside John",
+          "distance": 2,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            20,
+            4
+          ],
+          "health": 94,
+          "max_health": 100,
+          "energy": 14,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "pursue",
+          "reason": "Approach John for a melee attack",
+          "distance": 6,
+          "damage_taken": 6,
+          "attacks": 0
+        }
+      }
+    },
+    {
+      "step": 7,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            6,
+            4
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 10,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "escape",
+          "reason": "Follow a hazard-aware route to safety",
+          "distance": 6,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            4,
+            4
+          ],
+          "health": 120,
+          "max_health": 120,
+          "energy": 18,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "follow",
+          "reason": "Stay beside John",
+          "distance": 3,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            19,
+            4
+          ],
+          "health": 94,
+          "max_health": 100,
+          "energy": 13,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "pursue",
+          "reason": "Approach John for a melee attack",
+          "distance": 7,
+          "damage_taken": 6,
+          "attacks": 0
+        }
+      }
+    },
+    {
+      "step": 8,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            7,
+            4
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 9,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "escape",
+          "reason": "Follow a hazard-aware route to safety",
+          "distance": 7,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            5,
+            4
+          ],
+          "health": 120,
+          "max_health": 120,
+          "energy": 17,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "follow",
+          "reason": "Stay beside John",
+          "distance": 4,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            18,
+            4
+          ],
+          "health": 88,
+          "max_health": 100,
+          "energy": 12,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "pursue",
+          "reason": "Approach John for a melee attack",
+          "distance": 8,
+          "damage_taken": 12,
+          "attacks": 0
+        }
+      }
+    },
+    {
+      "step": 9,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            8,
+            4
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 8,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "escape",
+          "reason": "Follow a hazard-aware route to safety",
+          "distance": 8,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            6,
+            4
+          ],
+          "health": 120,
+          "max_health": 120,
+          "energy": 16,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "follow",
+          "reason": "Stay beside John",
+          "distance": 5,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            17,
+            4
+          ],
+          "health": 82,
+          "max_health": 100,
+          "energy": 11,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "pursue",
+          "reason": "Approach John for a melee attack",
+          "distance": 9,
+          "damage_taken": 18,
+          "attacks": 0
+        }
+      }
+    },
+    {
+      "step": 10,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            9,
+            4
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 7,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "escape",
+          "reason": "Follow a hazard-aware route to safety",
+          "distance": 9,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            7,
+            4
+          ],
+          "health": 120,
+          "max_health": 120,
+          "energy": 15,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "follow",
+          "reason": "Stay beside John",
+          "distance": 6,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            16,
+            4
+          ],
+          "health": 82,
+          "max_health": 100,
+          "energy": 10,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "pursue",
+          "reason": "Approach John for a melee attack",
+          "distance": 10,
+          "damage_taken": 18,
+          "attacks": 0
+        }
+      }
+    },
+    {
+      "step": 11,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            9,
+            5
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 6,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "escape",
+          "reason": "Follow a hazard-aware route to safety",
+          "distance": 10,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            8,
+            4
+          ],
+          "health": 120,
+          "max_health": 120,
+          "energy": 14,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "follow",
+          "reason": "Stay beside John",
+          "distance": 7,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            16,
+            5
+          ],
+          "health": 82,
+          "max_health": 100,
+          "energy": 9,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "pursue",
+          "reason": "Approach John for a melee attack",
+          "distance": 11,
+          "damage_taken": 18,
+          "attacks": 0
+        }
+      }
+    },
+    {
+      "step": 12,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            9,
+            6
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 5,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "escape",
+          "reason": "Follow a hazard-aware route to safety",
+          "distance": 11,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            8,
+            5
+          ],
+          "health": 120,
+          "max_health": 120,
+          "energy": 13,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "follow",
+          "reason": "Stay beside John",
+          "distance": 8,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            16,
+            6
+          ],
+          "health": 82,
+          "max_health": 100,
+          "energy": 8,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "pursue",
+          "reason": "Approach John for a melee attack",
+          "distance": 12,
+          "damage_taken": 18,
+          "attacks": 0
+        }
+      }
+    },
+    {
+      "step": 13,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            9,
+            7
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 4,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "escape",
+          "reason": "Follow a hazard-aware route to safety",
+          "distance": 12,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            8,
+            6
+          ],
+          "health": 120,
+          "max_health": 120,
+          "energy": 12,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "follow",
+          "reason": "Stay beside John",
+          "distance": 9,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            16,
+            7
+          ],
+          "health": 82,
+          "max_health": 100,
+          "energy": 7,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "pursue",
+          "reason": "Approach John for a melee attack",
+          "distance": 13,
+          "damage_taken": 18,
+          "attacks": 0
+        }
+      }
+    },
+    {
+      "step": 14,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            9,
+            8
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 3,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "escape",
+          "reason": "Follow a hazard-aware route to safety",
+          "distance": 13,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            8,
+            7
+          ],
+          "health": 120,
+          "max_health": 120,
+          "energy": 11,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "follow",
+          "reason": "Stay beside John",
+          "distance": 10,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            16,
+            8
+          ],
+          "health": 82,
+          "max_health": 100,
+          "energy": 6,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "pursue",
+          "reason": "Approach John for a melee attack",
+          "distance": 14,
+          "damage_taken": 18,
+          "attacks": 0
+        }
+      }
+    },
+    {
+      "step": 15,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            10,
+            8
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 2,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "escape",
+          "reason": "Follow a hazard-aware route to safety",
+          "distance": 14,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            8,
+            8
+          ],
+          "health": 120,
+          "max_health": 120,
+          "energy": 10,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "follow",
+          "reason": "Stay beside John",
+          "distance": 11,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            15,
+            8
+          ],
+          "health": 82,
+          "max_health": 100,
+          "energy": 5,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "pursue",
+          "reason": "Approach John for a melee attack",
+          "distance": 15,
+          "damage_taken": 18,
+          "attacks": 0
+        }
+      }
+    },
+    {
+      "step": 16,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            11,
+            8
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 1,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "escape",
+          "reason": "Follow a hazard-aware route to safety",
+          "distance": 15,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            8,
+            9
+          ],
+          "health": 120,
+          "max_health": 120,
+          "energy": 9,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "protect",
+          "reason": "Approach the adversary threatening John",
+          "distance": 12,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            14,
+            8
+          ],
+          "health": 82,
+          "max_health": 100,
+          "energy": 4,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "pursue",
+          "reason": "Approach John for a melee attack",
+          "distance": 16,
+          "damage_taken": 18,
+          "attacks": 0
+        }
+      }
+    },
+    {
+      "step": 17,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            10,
+            8
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 0,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "evade",
+          "reason": "Move away from the nearby T-1000",
+          "distance": 16,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            8,
+            10
+          ],
+          "health": 120,
+          "max_health": 120,
+          "energy": 8,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "protect",
+          "reason": "Approach the adversary threatening John",
+          "distance": 13,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            13,
+            8
+          ],
+          "health": 82,
+          "max_health": 100,
+          "energy": 3,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "pursue",
+          "reason": "Approach John for a melee attack",
+          "distance": 17,
+          "damage_taken": 18,
+          "attacks": 0
+        }
+      }
+    },
+    {
+      "step": 18,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            10,
+            8
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 4,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "recover",
+          "reason": "Too little energy to move",
+          "distance": 16,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            7,
+            10
+          ],
+          "health": 120,
+          "max_health": 120,
+          "energy": 7,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "protect",
+          "reason": "Approach the adversary threatening John",
+          "distance": 14,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            12,
+            8
+          ],
+          "health": 82,
+          "max_health": 100,
+          "energy": 2,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "pursue",
+          "reason": "Approach John for a melee attack",
+          "distance": 18,
+          "damage_taken": 18,
+          "attacks": 0
+        }
+      }
+    },
+    {
+      "step": 19,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            9,
+            8
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 3,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "evade",
+          "reason": "Move away from the nearby T-1000",
+          "distance": 17,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            7,
+            11
+          ],
+          "health": 120,
+          "max_health": 120,
+          "energy": 6,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "protect",
+          "reason": "Approach the adversary threatening John",
+          "distance": 15,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            11,
+            8
+          ],
+          "health": 82,
+          "max_health": 100,
+          "energy": 1,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "pursue",
+          "reason": "Approach John for a melee attack",
+          "distance": 19,
+          "damage_taken": 18,
+          "attacks": 0
+        }
+      }
+    },
+    {
+      "step": 20,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            9,
+            9
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 2,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "evade",
+          "reason": "Move away from the nearby T-1000",
+          "distance": 18,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            7,
+            12
+          ],
+          "health": 120,
+          "max_health": 120,
+          "energy": 5,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "protect",
+          "reason": "Approach the adversary threatening John",
+          "distance": 16,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            10,
+            8
+          ],
+          "health": 82,
+          "max_health": 100,
+          "energy": 0,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "pursue",
+          "reason": "Approach John for a melee attack",
+          "distance": 20,
+          "damage_taken": 18,
+          "attacks": 0
+        }
+      }
+    },
+    {
+      "step": 21,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            9,
+            10
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 1,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "evade",
+          "reason": "Move away from the nearby T-1000",
+          "distance": 19,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            7,
+            11
+          ],
+          "health": 120,
+          "max_health": 120,
+          "energy": 4,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "protect",
+          "reason": "Approach the adversary threatening John",
+          "distance": 17,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            10,
+            8
+          ],
+          "health": 82,
+          "max_health": 100,
+          "energy": 4,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "recover",
+          "reason": "Too little energy to move",
+          "distance": 20,
+          "damage_taken": 18,
+          "attacks": 0
+        }
+      }
+    },
+    {
+      "step": 22,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            9,
+            11
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 0,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "evade",
+          "reason": "Move away from the nearby T-1000",
+          "distance": 20,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            7,
+            10
+          ],
+          "health": 120,
+          "max_health": 120,
+          "energy": 3,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "protect",
+          "reason": "Approach the adversary threatening John",
+          "distance": 18,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            9,
+            8
+          ],
+          "health": 82,
+          "max_health": 100,
+          "energy": 3,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "pursue",
+          "reason": "Approach John for a melee attack",
+          "distance": 21,
+          "damage_taken": 18,
+          "attacks": 0
+        }
+      }
+    },
+    {
+      "step": 23,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            9,
+            11
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 4,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "recover",
+          "reason": "Too little energy to move",
+          "distance": 20,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            8,
+            10
+          ],
+          "health": 120,
+          "max_health": 120,
+          "energy": 2,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "protect",
+          "reason": "Approach the adversary threatening John",
+          "distance": 19,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            9,
+            9
+          ],
+          "health": 82,
+          "max_health": 100,
+          "energy": 2,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "pursue",
+          "reason": "Approach John for a melee attack",
+          "distance": 22,
+          "damage_taken": 18,
+          "attacks": 0
+        }
+      }
+    },
+    {
+      "step": 24,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            9,
+            12
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 3,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "evade",
+          "reason": "Move away from the nearby T-1000",
+          "distance": 21,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            8,
+            10
+          ],
+          "health": 120,
+          "max_health": 120,
+          "energy": 2,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "protect",
+          "reason": "Approach the adversary threatening John",
+          "distance": 19,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            9,
+            10
+          ],
+          "health": 82,
+          "max_health": 100,
+          "energy": 1,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "pursue",
+          "reason": "Approach John for a melee attack",
+          "distance": 23,
+          "damage_taken": 18,
+          "attacks": 0
+        }
+      }
+    },
+    {
+      "step": 25,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            9,
+            13
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 2,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "evade",
+          "reason": "Move away from the nearby T-1000",
+          "distance": 22,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            8,
+            10
+          ],
+          "health": 120,
+          "max_health": 120,
+          "energy": 6,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "recover",
+          "reason": "Recover enough energy for a melee attack",
+          "distance": 19,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            9,
+            10
+          ],
+          "health": 82,
+          "max_health": 100,
+          "energy": 5,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "recover",
+          "reason": "Recover enough energy for a melee attack",
+          "distance": 23,
+          "damage_taken": 18,
+          "attacks": 0
+        }
+      }
+    },
+    {
+      "step": 26,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            9,
+            14
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 1,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "evade",
+          "reason": "Move away from the nearby T-1000",
+          "distance": 23,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            8,
+            10
+          ],
+          "health": 108,
+          "max_health": 120,
+          "energy": 2,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "engage",
+          "reason": "Attack adjacent T-1000",
+          "distance": 19,
+          "damage_taken": 12,
+          "attacks": 1
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            9,
+            10
+          ],
+          "health": 64,
+          "max_health": 100,
+          "energy": 1,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "engage",
+          "reason": "Attack adjacent T-800",
+          "distance": 23,
+          "damage_taken": 36,
+          "attacks": 1
+        }
+      }
+    },
+    {
+      "step": 27,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            9,
+            15
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 0,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "escape",
+          "reason": "Follow a hazard-aware route to safety",
+          "distance": 24,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            8,
+            10
+          ],
+          "health": 108,
+          "max_health": 120,
+          "energy": 6,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "recover",
+          "reason": "Recover enough energy for a melee attack",
+          "distance": 19,
+          "damage_taken": 12,
+          "attacks": 1
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            9,
+            10
+          ],
+          "health": 64,
+          "max_health": 100,
+          "energy": 5,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "recover",
+          "reason": "Recover enough energy for a melee attack",
+          "distance": 23,
+          "damage_taken": 36,
+          "attacks": 1
+        }
+      }
+    },
+    {
+      "step": 28,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            9,
+            15
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 4,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "recover",
+          "reason": "Too little energy to move",
+          "distance": 24,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            8,
+            10
+          ],
+          "health": 96,
+          "max_health": 120,
+          "energy": 2,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "engage",
+          "reason": "Attack adjacent T-1000",
+          "distance": 19,
+          "damage_taken": 24,
+          "attacks": 2
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            9,
+            10
+          ],
+          "health": 46,
+          "max_health": 100,
+          "energy": 1,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "engage",
+          "reason": "Attack adjacent T-800",
+          "distance": 23,
+          "damage_taken": 54,
+          "attacks": 2
+        }
+      }
+    },
+    {
+      "step": 29,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            8,
+            15
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 3,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "escape",
+          "reason": "Follow a hazard-aware route to safety",
+          "distance": 25,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            8,
+            10
+          ],
+          "health": 96,
+          "max_health": 120,
+          "energy": 6,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "recover",
+          "reason": "Recover enough energy for a melee attack",
+          "distance": 19,
+          "damage_taken": 24,
+          "attacks": 2
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            9,
+            10
+          ],
+          "health": 46,
+          "max_health": 100,
+          "energy": 5,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "recover",
+          "reason": "Recover enough energy for a melee attack",
+          "distance": 23,
+          "damage_taken": 54,
+          "attacks": 2
+        }
+      }
+    },
+    {
+      "step": 30,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            7,
+            15
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 2,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "escape",
+          "reason": "Follow a hazard-aware route to safety",
+          "distance": 26,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            8,
+            10
+          ],
+          "health": 84,
+          "max_health": 120,
+          "energy": 2,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "engage",
+          "reason": "Attack adjacent T-1000",
+          "distance": 19,
+          "damage_taken": 36,
+          "attacks": 3
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            9,
+            10
+          ],
+          "health": 28,
+          "max_health": 100,
+          "energy": 1,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "engage",
+          "reason": "Attack adjacent T-800",
+          "distance": 23,
+          "damage_taken": 72,
+          "attacks": 3
+        }
+      }
+    },
+    {
+      "step": 31,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            6,
+            15
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 1,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "escape",
+          "reason": "Follow a hazard-aware route to safety",
+          "distance": 27,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            8,
+            10
+          ],
+          "health": 84,
+          "max_health": 120,
+          "energy": 6,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "recover",
+          "reason": "Recover enough energy for a melee attack",
+          "distance": 19,
+          "damage_taken": 36,
+          "attacks": 3
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            9,
+            10
+          ],
+          "health": 28,
+          "max_health": 100,
+          "energy": 5,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "recover",
+          "reason": "Recover enough energy for a melee attack",
+          "distance": 23,
+          "damage_taken": 72,
+          "attacks": 3
+        }
+      }
+    },
+    {
+      "step": 32,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            6,
+            16
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 0,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "escape",
+          "reason": "Follow a hazard-aware route to safety",
+          "distance": 28,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            8,
+            10
+          ],
+          "health": 72,
+          "max_health": 120,
+          "energy": 2,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "engage",
+          "reason": "Attack adjacent T-1000",
+          "distance": 19,
+          "damage_taken": 48,
+          "attacks": 4
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            9,
+            10
+          ],
+          "health": 10,
+          "max_health": 100,
+          "energy": 1,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "engage",
+          "reason": "Attack adjacent T-800",
+          "distance": 23,
+          "damage_taken": 90,
+          "attacks": 4
+        }
+      }
+    },
+    {
+      "step": 33,
+      "outcome": null,
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            6,
+            16
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 4,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "recover",
+          "reason": "Too little energy to move",
+          "distance": 28,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            8,
+            10
+          ],
+          "health": 72,
+          "max_health": 120,
+          "energy": 6,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "recover",
+          "reason": "Recover enough energy for a melee attack",
+          "distance": 19,
+          "damage_taken": 48,
+          "attacks": 4
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            9,
+            10
+          ],
+          "health": 10,
+          "max_health": 100,
+          "energy": 5,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "recover",
+          "reason": "Recover enough energy for a melee attack",
+          "distance": 23,
+          "damage_taken": 90,
+          "attacks": 4
+        }
+      }
+    },
+    {
+      "step": 34,
+      "outcome": "adversary_eliminated",
+      "agents": {
+        "john": {
+          "key": "john",
+          "position": [
+            6,
+            17
+          ],
+          "health": 100,
+          "max_health": 100,
+          "energy": 3,
+          "max_energy": 16,
+          "attack_damage": 0,
+          "state": "escape",
+          "reason": "Follow a hazard-aware route to safety",
+          "distance": 29,
+          "damage_taken": 0,
+          "attacks": 0
+        },
+        "t800": {
+          "key": "t800",
+          "position": [
+            8,
+            10
+          ],
+          "health": 60,
+          "max_health": 120,
+          "energy": 2,
+          "max_energy": 20,
+          "attack_damage": 18,
+          "state": "engage",
+          "reason": "Attack adjacent T-1000",
+          "distance": 19,
+          "damage_taken": 60,
+          "attacks": 5
+        },
+        "t1000": {
+          "key": "t1000",
+          "position": [
+            9,
+            10
+          ],
+          "health": 0,
+          "max_health": 100,
+          "energy": 1,
+          "max_energy": 20,
+          "attack_damage": 12,
+          "state": "eliminated",
+          "reason": "Eliminated by combat",
+          "distance": 23,
+          "damage_taken": 100,
+          "attacks": 5
+        }
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "step": 1,
+      "agent": "john",
+      "kind": "move",
+      "state": "escape",
+      "reason": "Follow a hazard-aware route to safety",
+      "destination": [
+        2,
+        3
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 1,
+      "agent": "t800",
+      "kind": "rest",
+      "state": "guard",
+      "reason": "Already in position",
+      "destination": null,
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 1,
+      "agent": "t1000",
+      "kind": "move",
+      "state": "pursue",
+      "reason": "Approach John for a melee attack",
+      "destination": [
+        25,
+        4
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 2,
+      "agent": "john",
+      "kind": "move",
+      "state": "escape",
+      "reason": "Follow a hazard-aware route to safety",
+      "destination": [
+        3,
+        3
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 2,
+      "agent": "t800",
+      "kind": "move",
+      "state": "follow",
+      "reason": "Stay beside John",
+      "destination": [
+        3,
+        3
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 2,
+      "agent": "t1000",
+      "kind": "move",
+      "state": "pursue",
+      "reason": "Approach John for a melee attack",
+      "destination": [
+        24,
+        4
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 3,
+      "agent": "john",
+      "kind": "move",
+      "state": "escape",
+      "reason": "Follow a hazard-aware route to safety",
+      "destination": [
+        2,
+        4
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 3,
+      "agent": "t800",
+      "kind": "rest",
+      "state": "guard",
+      "reason": "Already in position",
+      "destination": null,
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 3,
+      "agent": "t1000",
+      "kind": "move",
+      "state": "pursue",
+      "reason": "Approach John for a melee attack",
+      "destination": [
+        23,
+        4
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 4,
+      "agent": "john",
+      "kind": "move",
+      "state": "escape",
+      "reason": "Follow a hazard-aware route to safety",
+      "destination": [
+        3,
+        4
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 4,
+      "agent": "t800",
+      "kind": "move",
+      "state": "follow",
+      "reason": "Stay beside John",
+      "destination": [
+        3,
+        4
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 4,
+      "agent": "t1000",
+      "kind": "move",
+      "state": "pursue",
+      "reason": "Approach John for a melee attack",
+      "destination": [
+        22,
+        4
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 5,
+      "agent": "john",
+      "kind": "move",
+      "state": "escape",
+      "reason": "Follow a hazard-aware route to safety",
+      "destination": [
+        4,
+        4
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 5,
+      "agent": "t800",
+      "kind": "rest",
+      "state": "guard",
+      "reason": "Already in position",
+      "destination": null,
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 5,
+      "agent": "t1000",
+      "kind": "move",
+      "state": "pursue",
+      "reason": "Approach John for a melee attack",
+      "destination": [
+        21,
+        4
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 6,
+      "agent": "john",
+      "kind": "move",
+      "state": "escape",
+      "reason": "Follow a hazard-aware route to safety",
+      "destination": [
+        5,
+        4
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 6,
+      "agent": "t800",
+      "kind": "move",
+      "state": "follow",
+      "reason": "Stay beside John",
+      "destination": [
+        3,
+        4
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 6,
+      "agent": "t1000",
+      "kind": "move",
+      "state": "pursue",
+      "reason": "Approach John for a melee attack",
+      "destination": [
+        20,
+        4
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 7,
+      "agent": "john",
+      "kind": "move",
+      "state": "escape",
+      "reason": "Follow a hazard-aware route to safety",
+      "destination": [
+        6,
+        4
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 7,
+      "agent": "t800",
+      "kind": "move",
+      "state": "follow",
+      "reason": "Stay beside John",
+      "destination": [
+        4,
+        4
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 7,
+      "agent": "t1000",
+      "kind": "move",
+      "state": "pursue",
+      "reason": "Approach John for a melee attack",
+      "destination": [
+        19,
+        4
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 8,
+      "agent": "john",
+      "kind": "move",
+      "state": "escape",
+      "reason": "Follow a hazard-aware route to safety",
+      "destination": [
+        7,
+        4
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 8,
+      "agent": "t800",
+      "kind": "move",
+      "state": "follow",
+      "reason": "Stay beside John",
+      "destination": [
+        5,
+        4
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 8,
+      "agent": "t1000",
+      "kind": "move",
+      "state": "pursue",
+      "reason": "Approach John for a melee attack",
+      "destination": [
+        18,
+        4
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 9,
+      "agent": "john",
+      "kind": "move",
+      "state": "escape",
+      "reason": "Follow a hazard-aware route to safety",
+      "destination": [
+        8,
+        4
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 9,
+      "agent": "t800",
+      "kind": "move",
+      "state": "follow",
+      "reason": "Stay beside John",
+      "destination": [
+        6,
+        4
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 9,
+      "agent": "t1000",
+      "kind": "move",
+      "state": "pursue",
+      "reason": "Approach John for a melee attack",
+      "destination": [
+        17,
+        4
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 10,
+      "agent": "john",
+      "kind": "move",
+      "state": "escape",
+      "reason": "Follow a hazard-aware route to safety",
+      "destination": [
+        9,
+        4
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 10,
+      "agent": "t800",
+      "kind": "move",
+      "state": "follow",
+      "reason": "Stay beside John",
+      "destination": [
+        7,
+        4
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 10,
+      "agent": "t1000",
+      "kind": "move",
+      "state": "pursue",
+      "reason": "Approach John for a melee attack",
+      "destination": [
+        16,
+        4
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 11,
+      "agent": "john",
+      "kind": "move",
+      "state": "escape",
+      "reason": "Follow a hazard-aware route to safety",
+      "destination": [
+        9,
+        5
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 11,
+      "agent": "t800",
+      "kind": "move",
+      "state": "follow",
+      "reason": "Stay beside John",
+      "destination": [
+        8,
+        4
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 11,
+      "agent": "t1000",
+      "kind": "move",
+      "state": "pursue",
+      "reason": "Approach John for a melee attack",
+      "destination": [
+        16,
+        5
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 12,
+      "agent": "john",
+      "kind": "move",
+      "state": "escape",
+      "reason": "Follow a hazard-aware route to safety",
+      "destination": [
+        9,
+        6
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 12,
+      "agent": "t800",
+      "kind": "move",
+      "state": "follow",
+      "reason": "Stay beside John",
+      "destination": [
+        8,
+        5
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 12,
+      "agent": "t1000",
+      "kind": "move",
+      "state": "pursue",
+      "reason": "Approach John for a melee attack",
+      "destination": [
+        16,
+        6
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 13,
+      "agent": "john",
+      "kind": "move",
+      "state": "escape",
+      "reason": "Follow a hazard-aware route to safety",
+      "destination": [
+        9,
+        7
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 13,
+      "agent": "t800",
+      "kind": "move",
+      "state": "follow",
+      "reason": "Stay beside John",
+      "destination": [
+        8,
+        6
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 13,
+      "agent": "t1000",
+      "kind": "move",
+      "state": "pursue",
+      "reason": "Approach John for a melee attack",
+      "destination": [
+        16,
+        7
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 14,
+      "agent": "john",
+      "kind": "move",
+      "state": "escape",
+      "reason": "Follow a hazard-aware route to safety",
+      "destination": [
+        9,
+        8
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 14,
+      "agent": "t800",
+      "kind": "move",
+      "state": "follow",
+      "reason": "Stay beside John",
+      "destination": [
+        8,
+        7
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 14,
+      "agent": "t1000",
+      "kind": "move",
+      "state": "pursue",
+      "reason": "Approach John for a melee attack",
+      "destination": [
+        16,
+        8
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 15,
+      "agent": "john",
+      "kind": "move",
+      "state": "escape",
+      "reason": "Follow a hazard-aware route to safety",
+      "destination": [
+        10,
+        8
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 15,
+      "agent": "t800",
+      "kind": "move",
+      "state": "follow",
+      "reason": "Stay beside John",
+      "destination": [
+        8,
+        8
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 15,
+      "agent": "t1000",
+      "kind": "move",
+      "state": "pursue",
+      "reason": "Approach John for a melee attack",
+      "destination": [
+        15,
+        8
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 16,
+      "agent": "john",
+      "kind": "move",
+      "state": "escape",
+      "reason": "Follow a hazard-aware route to safety",
+      "destination": [
+        11,
+        8
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 16,
+      "agent": "t800",
+      "kind": "move",
+      "state": "protect",
+      "reason": "Approach the adversary threatening John",
+      "destination": [
+        8,
+        9
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 16,
+      "agent": "t1000",
+      "kind": "move",
+      "state": "pursue",
+      "reason": "Approach John for a melee attack",
+      "destination": [
+        14,
+        8
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 17,
+      "agent": "john",
+      "kind": "move",
+      "state": "evade",
+      "reason": "Move away from the nearby T-1000",
+      "destination": [
+        10,
+        8
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 17,
+      "agent": "t800",
+      "kind": "move",
+      "state": "protect",
+      "reason": "Approach the adversary threatening John",
+      "destination": [
+        8,
+        10
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 17,
+      "agent": "t1000",
+      "kind": "move",
+      "state": "pursue",
+      "reason": "Approach John for a melee attack",
+      "destination": [
+        13,
+        8
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 18,
+      "agent": "john",
+      "kind": "rest",
+      "state": "recover",
+      "reason": "Too little energy to move",
+      "destination": null,
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 18,
+      "agent": "t800",
+      "kind": "move",
+      "state": "protect",
+      "reason": "Approach the adversary threatening John",
+      "destination": [
+        7,
+        10
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 18,
+      "agent": "t1000",
+      "kind": "move",
+      "state": "pursue",
+      "reason": "Approach John for a melee attack",
+      "destination": [
+        12,
+        8
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 19,
+      "agent": "john",
+      "kind": "move",
+      "state": "evade",
+      "reason": "Move away from the nearby T-1000",
+      "destination": [
+        9,
+        8
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 19,
+      "agent": "t800",
+      "kind": "move",
+      "state": "protect",
+      "reason": "Approach the adversary threatening John",
+      "destination": [
+        7,
+        11
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 19,
+      "agent": "t1000",
+      "kind": "move",
+      "state": "pursue",
+      "reason": "Approach John for a melee attack",
+      "destination": [
+        11,
+        8
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 20,
+      "agent": "john",
+      "kind": "move",
+      "state": "evade",
+      "reason": "Move away from the nearby T-1000",
+      "destination": [
+        9,
+        9
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 20,
+      "agent": "t800",
+      "kind": "move",
+      "state": "protect",
+      "reason": "Approach the adversary threatening John",
+      "destination": [
+        7,
+        12
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 20,
+      "agent": "t1000",
+      "kind": "move",
+      "state": "pursue",
+      "reason": "Approach John for a melee attack",
+      "destination": [
+        10,
+        8
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 21,
+      "agent": "john",
+      "kind": "move",
+      "state": "evade",
+      "reason": "Move away from the nearby T-1000",
+      "destination": [
+        9,
+        10
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 21,
+      "agent": "t800",
+      "kind": "move",
+      "state": "protect",
+      "reason": "Approach the adversary threatening John",
+      "destination": [
+        7,
+        11
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 21,
+      "agent": "t1000",
+      "kind": "rest",
+      "state": "recover",
+      "reason": "Too little energy to move",
+      "destination": null,
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 22,
+      "agent": "john",
+      "kind": "move",
+      "state": "evade",
+      "reason": "Move away from the nearby T-1000",
+      "destination": [
+        9,
+        11
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 22,
+      "agent": "t800",
+      "kind": "move",
+      "state": "protect",
+      "reason": "Approach the adversary threatening John",
+      "destination": [
+        7,
+        10
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 22,
+      "agent": "t1000",
+      "kind": "move",
+      "state": "pursue",
+      "reason": "Approach John for a melee attack",
+      "destination": [
+        9,
+        8
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 23,
+      "agent": "john",
+      "kind": "rest",
+      "state": "recover",
+      "reason": "Too little energy to move",
+      "destination": null,
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 23,
+      "agent": "t800",
+      "kind": "move",
+      "state": "protect",
+      "reason": "Approach the adversary threatening John",
+      "destination": [
+        8,
+        10
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 23,
+      "agent": "t1000",
+      "kind": "move",
+      "state": "pursue",
+      "reason": "Approach John for a melee attack",
+      "destination": [
+        9,
+        9
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 24,
+      "agent": "john",
+      "kind": "move",
+      "state": "evade",
+      "reason": "Move away from the nearby T-1000",
+      "destination": [
+        9,
+        12
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 24,
+      "agent": "t800",
+      "kind": "move",
+      "state": "protect",
+      "reason": "Approach the adversary threatening John",
+      "destination": [
+        9,
+        10
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 24,
+      "agent": "t1000",
+      "kind": "move",
+      "state": "pursue",
+      "reason": "Approach John for a melee attack",
+      "destination": [
+        9,
+        10
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 25,
+      "agent": "john",
+      "kind": "move",
+      "state": "evade",
+      "reason": "Move away from the nearby T-1000",
+      "destination": [
+        9,
+        13
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 25,
+      "agent": "t800",
+      "kind": "rest",
+      "state": "recover",
+      "reason": "Recover enough energy for a melee attack",
+      "destination": null,
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 25,
+      "agent": "t1000",
+      "kind": "rest",
+      "state": "recover",
+      "reason": "Recover enough energy for a melee attack",
+      "destination": null,
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 26,
+      "agent": "john",
+      "kind": "move",
+      "state": "evade",
+      "reason": "Move away from the nearby T-1000",
+      "destination": [
+        9,
+        14
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 26,
+      "agent": "t800",
+      "kind": "attack",
+      "state": "engage",
+      "reason": "Attack adjacent T-1000",
+      "destination": null,
+      "target": "t1000",
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 26,
+      "agent": "t1000",
+      "kind": "attack",
+      "state": "engage",
+      "reason": "Attack adjacent T-800",
+      "destination": null,
+      "target": "t800",
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 27,
+      "agent": "john",
+      "kind": "move",
+      "state": "escape",
+      "reason": "Follow a hazard-aware route to safety",
+      "destination": [
+        9,
+        15
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 27,
+      "agent": "t800",
+      "kind": "rest",
+      "state": "recover",
+      "reason": "Recover enough energy for a melee attack",
+      "destination": null,
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 27,
+      "agent": "t1000",
+      "kind": "rest",
+      "state": "recover",
+      "reason": "Recover enough energy for a melee attack",
+      "destination": null,
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 28,
+      "agent": "john",
+      "kind": "rest",
+      "state": "recover",
+      "reason": "Too little energy to move",
+      "destination": null,
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 28,
+      "agent": "t800",
+      "kind": "attack",
+      "state": "engage",
+      "reason": "Attack adjacent T-1000",
+      "destination": null,
+      "target": "t1000",
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 28,
+      "agent": "t1000",
+      "kind": "attack",
+      "state": "engage",
+      "reason": "Attack adjacent T-800",
+      "destination": null,
+      "target": "t800",
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 29,
+      "agent": "john",
+      "kind": "move",
+      "state": "escape",
+      "reason": "Follow a hazard-aware route to safety",
+      "destination": [
+        8,
+        15
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 29,
+      "agent": "t800",
+      "kind": "rest",
+      "state": "recover",
+      "reason": "Recover enough energy for a melee attack",
+      "destination": null,
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 29,
+      "agent": "t1000",
+      "kind": "rest",
+      "state": "recover",
+      "reason": "Recover enough energy for a melee attack",
+      "destination": null,
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 30,
+      "agent": "john",
+      "kind": "move",
+      "state": "escape",
+      "reason": "Follow a hazard-aware route to safety",
+      "destination": [
+        7,
+        15
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 30,
+      "agent": "t800",
+      "kind": "attack",
+      "state": "engage",
+      "reason": "Attack adjacent T-1000",
+      "destination": null,
+      "target": "t1000",
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 30,
+      "agent": "t1000",
+      "kind": "attack",
+      "state": "engage",
+      "reason": "Attack adjacent T-800",
+      "destination": null,
+      "target": "t800",
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 31,
+      "agent": "john",
+      "kind": "move",
+      "state": "escape",
+      "reason": "Follow a hazard-aware route to safety",
+      "destination": [
+        6,
+        15
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 31,
+      "agent": "t800",
+      "kind": "rest",
+      "state": "recover",
+      "reason": "Recover enough energy for a melee attack",
+      "destination": null,
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 31,
+      "agent": "t1000",
+      "kind": "rest",
+      "state": "recover",
+      "reason": "Recover enough energy for a melee attack",
+      "destination": null,
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 32,
+      "agent": "john",
+      "kind": "move",
+      "state": "escape",
+      "reason": "Follow a hazard-aware route to safety",
+      "destination": [
+        6,
+        16
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 32,
+      "agent": "t800",
+      "kind": "attack",
+      "state": "engage",
+      "reason": "Attack adjacent T-1000",
+      "destination": null,
+      "target": "t1000",
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 32,
+      "agent": "t1000",
+      "kind": "attack",
+      "state": "engage",
+      "reason": "Attack adjacent T-800",
+      "destination": null,
+      "target": "t800",
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 33,
+      "agent": "john",
+      "kind": "rest",
+      "state": "recover",
+      "reason": "Too little energy to move",
+      "destination": null,
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 33,
+      "agent": "t800",
+      "kind": "rest",
+      "state": "recover",
+      "reason": "Recover enough energy for a melee attack",
+      "destination": null,
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 33,
+      "agent": "t1000",
+      "kind": "rest",
+      "state": "recover",
+      "reason": "Recover enough energy for a melee attack",
+      "destination": null,
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 34,
+      "agent": "john",
+      "kind": "move",
+      "state": "escape",
+      "reason": "Follow a hazard-aware route to safety",
+      "destination": [
+        6,
+        17
+      ],
+      "target": null,
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 34,
+      "agent": "t800",
+      "kind": "attack",
+      "state": "engage",
+      "reason": "Attack adjacent T-1000",
+      "destination": null,
+      "target": "t1000",
+      "information": "full positions",
+      "scores": {}
+    },
+    {
+      "step": 34,
+      "agent": "t1000",
+      "kind": "attack",
+      "state": "engage",
+      "reason": "Attack adjacent T-800",
+      "destination": null,
+      "target": "t800",
+      "information": "full positions",
+      "scores": {}
+    }
+  ],
+  "events": [
+    {
+      "step": 1,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        2,
+        2
+      ],
+      "destination": [
+        2,
+        3
+      ]
+    },
+    {
+      "step": 1,
+      "kind": "move",
+      "agent": "t1000",
+      "origin": [
+        26,
+        4
+      ],
+      "destination": [
+        25,
+        4
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "move",
+      "agent": "t800",
+      "origin": [
+        3,
+        2
+      ],
+      "destination": [
+        3,
+        3
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "move",
+      "agent": "t1000",
+      "origin": [
+        25,
+        4
+      ],
+      "destination": [
+        24,
+        4
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "blocked",
+      "agent": "john",
+      "reason": "Another agent won this contested cell"
+    },
+    {
+      "step": 3,
+      "kind": "recover",
+      "agent": "t800",
+      "amount": 1
+    },
+    {
+      "step": 3,
+      "kind": "move",
+      "agent": "t1000",
+      "origin": [
+        24,
+        4
+      ],
+      "destination": [
+        23,
+        4
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        2,
+        3
+      ],
+      "destination": [
+        2,
+        4
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        2,
+        4
+      ],
+      "destination": [
+        3,
+        4
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "blocked",
+      "agent": "t800",
+      "reason": "Another agent won this contested cell"
+    },
+    {
+      "step": 4,
+      "kind": "move",
+      "agent": "t1000",
+      "origin": [
+        23,
+        4
+      ],
+      "destination": [
+        22,
+        4
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "damage",
+      "agent": "t1000",
+      "amount": 6,
+      "source": "hazard"
+    },
+    {
+      "step": 5,
+      "kind": "move",
+      "agent": "t1000",
+      "origin": [
+        22,
+        4
+      ],
+      "destination": [
+        21,
+        4
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        3,
+        4
+      ],
+      "destination": [
+        4,
+        4
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "move",
+      "agent": "t1000",
+      "origin": [
+        21,
+        4
+      ],
+      "destination": [
+        20,
+        4
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        4,
+        4
+      ],
+      "destination": [
+        5,
+        4
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "move",
+      "agent": "t800",
+      "origin": [
+        3,
+        3
+      ],
+      "destination": [
+        3,
+        4
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        5,
+        4
+      ],
+      "destination": [
+        6,
+        4
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "move",
+      "agent": "t800",
+      "origin": [
+        3,
+        4
+      ],
+      "destination": [
+        4,
+        4
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "move",
+      "agent": "t1000",
+      "origin": [
+        20,
+        4
+      ],
+      "destination": [
+        19,
+        4
+      ]
+    },
+    {
+      "step": 8,
+      "kind": "move",
+      "agent": "t800",
+      "origin": [
+        4,
+        4
+      ],
+      "destination": [
+        5,
+        4
+      ]
+    },
+    {
+      "step": 8,
+      "kind": "move",
+      "agent": "t1000",
+      "origin": [
+        19,
+        4
+      ],
+      "destination": [
+        18,
+        4
+      ]
+    },
+    {
+      "step": 8,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        6,
+        4
+      ],
+      "destination": [
+        7,
+        4
+      ]
+    },
+    {
+      "step": 8,
+      "kind": "damage",
+      "agent": "t1000",
+      "amount": 6,
+      "source": "hazard"
+    },
+    {
+      "step": 9,
+      "kind": "move",
+      "agent": "t1000",
+      "origin": [
+        18,
+        4
+      ],
+      "destination": [
+        17,
+        4
+      ]
+    },
+    {
+      "step": 9,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        7,
+        4
+      ],
+      "destination": [
+        8,
+        4
+      ]
+    },
+    {
+      "step": 9,
+      "kind": "move",
+      "agent": "t800",
+      "origin": [
+        5,
+        4
+      ],
+      "destination": [
+        6,
+        4
+      ]
+    },
+    {
+      "step": 9,
+      "kind": "damage",
+      "agent": "t1000",
+      "amount": 6,
+      "source": "hazard"
+    },
+    {
+      "step": 10,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        8,
+        4
+      ],
+      "destination": [
+        9,
+        4
+      ]
+    },
+    {
+      "step": 10,
+      "kind": "move",
+      "agent": "t800",
+      "origin": [
+        6,
+        4
+      ],
+      "destination": [
+        7,
+        4
+      ]
+    },
+    {
+      "step": 10,
+      "kind": "move",
+      "agent": "t1000",
+      "origin": [
+        17,
+        4
+      ],
+      "destination": [
+        16,
+        4
+      ]
+    },
+    {
+      "step": 11,
+      "kind": "move",
+      "agent": "t800",
+      "origin": [
+        7,
+        4
+      ],
+      "destination": [
+        8,
+        4
+      ]
+    },
+    {
+      "step": 11,
+      "kind": "move",
+      "agent": "t1000",
+      "origin": [
+        16,
+        4
+      ],
+      "destination": [
+        16,
+        5
+      ]
+    },
+    {
+      "step": 11,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        9,
+        4
+      ],
+      "destination": [
+        9,
+        5
+      ]
+    },
+    {
+      "step": 12,
+      "kind": "move",
+      "agent": "t1000",
+      "origin": [
+        16,
+        5
+      ],
+      "destination": [
+        16,
+        6
+      ]
+    },
+    {
+      "step": 12,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        9,
+        5
+      ],
+      "destination": [
+        9,
+        6
+      ]
+    },
+    {
+      "step": 12,
+      "kind": "move",
+      "agent": "t800",
+      "origin": [
+        8,
+        4
+      ],
+      "destination": [
+        8,
+        5
+      ]
+    },
+    {
+      "step": 13,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        9,
+        6
+      ],
+      "destination": [
+        9,
+        7
+      ]
+    },
+    {
+      "step": 13,
+      "kind": "move",
+      "agent": "t800",
+      "origin": [
+        8,
+        5
+      ],
+      "destination": [
+        8,
+        6
+      ]
+    },
+    {
+      "step": 13,
+      "kind": "move",
+      "agent": "t1000",
+      "origin": [
+        16,
+        6
+      ],
+      "destination": [
+        16,
+        7
+      ]
+    },
+    {
+      "step": 14,
+      "kind": "move",
+      "agent": "t800",
+      "origin": [
+        8,
+        6
+      ],
+      "destination": [
+        8,
+        7
+      ]
+    },
+    {
+      "step": 14,
+      "kind": "move",
+      "agent": "t1000",
+      "origin": [
+        16,
+        7
+      ],
+      "destination": [
+        16,
+        8
+      ]
+    },
+    {
+      "step": 14,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        9,
+        7
+      ],
+      "destination": [
+        9,
+        8
+      ]
+    },
+    {
+      "step": 15,
+      "kind": "move",
+      "agent": "t1000",
+      "origin": [
+        16,
+        8
+      ],
+      "destination": [
+        15,
+        8
+      ]
+    },
+    {
+      "step": 15,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        9,
+        8
+      ],
+      "destination": [
+        10,
+        8
+      ]
+    },
+    {
+      "step": 15,
+      "kind": "move",
+      "agent": "t800",
+      "origin": [
+        8,
+        7
+      ],
+      "destination": [
+        8,
+        8
+      ]
+    },
+    {
+      "step": 16,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        10,
+        8
+      ],
+      "destination": [
+        11,
+        8
+      ]
+    },
+    {
+      "step": 16,
+      "kind": "move",
+      "agent": "t800",
+      "origin": [
+        8,
+        8
+      ],
+      "destination": [
+        8,
+        9
+      ]
+    },
+    {
+      "step": 16,
+      "kind": "move",
+      "agent": "t1000",
+      "origin": [
+        15,
+        8
+      ],
+      "destination": [
+        14,
+        8
+      ]
+    },
+    {
+      "step": 17,
+      "kind": "move",
+      "agent": "t800",
+      "origin": [
+        8,
+        9
+      ],
+      "destination": [
+        8,
+        10
+      ]
+    },
+    {
+      "step": 17,
+      "kind": "move",
+      "agent": "t1000",
+      "origin": [
+        14,
+        8
+      ],
+      "destination": [
+        13,
+        8
+      ]
+    },
+    {
+      "step": 17,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        11,
+        8
+      ],
+      "destination": [
+        10,
+        8
+      ]
+    },
+    {
+      "step": 18,
+      "kind": "recover",
+      "agent": "john",
+      "amount": 4
+    },
+    {
+      "step": 18,
+      "kind": "move",
+      "agent": "t1000",
+      "origin": [
+        13,
+        8
+      ],
+      "destination": [
+        12,
+        8
+      ]
+    },
+    {
+      "step": 18,
+      "kind": "move",
+      "agent": "t800",
+      "origin": [
+        8,
+        10
+      ],
+      "destination": [
+        7,
+        10
+      ]
+    },
+    {
+      "step": 19,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        10,
+        8
+      ],
+      "destination": [
+        9,
+        8
+      ]
+    },
+    {
+      "step": 19,
+      "kind": "move",
+      "agent": "t800",
+      "origin": [
+        7,
+        10
+      ],
+      "destination": [
+        7,
+        11
+      ]
+    },
+    {
+      "step": 19,
+      "kind": "move",
+      "agent": "t1000",
+      "origin": [
+        12,
+        8
+      ],
+      "destination": [
+        11,
+        8
+      ]
+    },
+    {
+      "step": 20,
+      "kind": "move",
+      "agent": "t800",
+      "origin": [
+        7,
+        11
+      ],
+      "destination": [
+        7,
+        12
+      ]
+    },
+    {
+      "step": 20,
+      "kind": "move",
+      "agent": "t1000",
+      "origin": [
+        11,
+        8
+      ],
+      "destination": [
+        10,
+        8
+      ]
+    },
+    {
+      "step": 20,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        9,
+        8
+      ],
+      "destination": [
+        9,
+        9
+      ]
+    },
+    {
+      "step": 21,
+      "kind": "recover",
+      "agent": "t1000",
+      "amount": 4
+    },
+    {
+      "step": 21,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        9,
+        9
+      ],
+      "destination": [
+        9,
+        10
+      ]
+    },
+    {
+      "step": 21,
+      "kind": "move",
+      "agent": "t800",
+      "origin": [
+        7,
+        12
+      ],
+      "destination": [
+        7,
+        11
+      ]
+    },
+    {
+      "step": 22,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        9,
+        10
+      ],
+      "destination": [
+        9,
+        11
+      ]
+    },
+    {
+      "step": 22,
+      "kind": "move",
+      "agent": "t800",
+      "origin": [
+        7,
+        11
+      ],
+      "destination": [
+        7,
+        10
+      ]
+    },
+    {
+      "step": 22,
+      "kind": "move",
+      "agent": "t1000",
+      "origin": [
+        10,
+        8
+      ],
+      "destination": [
+        9,
+        8
+      ]
+    },
+    {
+      "step": 23,
+      "kind": "recover",
+      "agent": "john",
+      "amount": 4
+    },
+    {
+      "step": 23,
+      "kind": "move",
+      "agent": "t800",
+      "origin": [
+        7,
+        10
+      ],
+      "destination": [
+        8,
+        10
+      ]
+    },
+    {
+      "step": 23,
+      "kind": "move",
+      "agent": "t1000",
+      "origin": [
+        9,
+        8
+      ],
+      "destination": [
+        9,
+        9
+      ]
+    },
+    {
+      "step": 24,
+      "kind": "move",
+      "agent": "t1000",
+      "origin": [
+        9,
+        9
+      ],
+      "destination": [
+        9,
+        10
+      ]
+    },
+    {
+      "step": 24,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        9,
+        11
+      ],
+      "destination": [
+        9,
+        12
+      ]
+    },
+    {
+      "step": 24,
+      "kind": "blocked",
+      "agent": "t800",
+      "reason": "Another agent won this contested cell"
+    },
+    {
+      "step": 25,
+      "kind": "recover",
+      "agent": "t800",
+      "amount": 4
+    },
+    {
+      "step": 25,
+      "kind": "recover",
+      "agent": "t1000",
+      "amount": 4
+    },
+    {
+      "step": 25,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        9,
+        12
+      ],
+      "destination": [
+        9,
+        13
+      ]
+    },
+    {
+      "step": 26,
+      "kind": "attack",
+      "agent": "t800",
+      "target": "t1000",
+      "damage": 18
+    },
+    {
+      "step": 26,
+      "kind": "attack",
+      "agent": "t1000",
+      "target": "t800",
+      "damage": 12
+    },
+    {
+      "step": 26,
+      "kind": "damage",
+      "agent": "t800",
+      "amount": 12,
+      "source": "combat"
+    },
+    {
+      "step": 26,
+      "kind": "damage",
+      "agent": "t1000",
+      "amount": 18,
+      "source": "combat"
+    },
+    {
+      "step": 26,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        9,
+        13
+      ],
+      "destination": [
+        9,
+        14
+      ]
+    },
+    {
+      "step": 27,
+      "kind": "recover",
+      "agent": "t800",
+      "amount": 4
+    },
+    {
+      "step": 27,
+      "kind": "recover",
+      "agent": "t1000",
+      "amount": 4
+    },
+    {
+      "step": 27,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        9,
+        14
+      ],
+      "destination": [
+        9,
+        15
+      ]
+    },
+    {
+      "step": 28,
+      "kind": "attack",
+      "agent": "t800",
+      "target": "t1000",
+      "damage": 18
+    },
+    {
+      "step": 28,
+      "kind": "attack",
+      "agent": "t1000",
+      "target": "t800",
+      "damage": 12
+    },
+    {
+      "step": 28,
+      "kind": "damage",
+      "agent": "t800",
+      "amount": 12,
+      "source": "combat"
+    },
+    {
+      "step": 28,
+      "kind": "damage",
+      "agent": "t1000",
+      "amount": 18,
+      "source": "combat"
+    },
+    {
+      "step": 28,
+      "kind": "recover",
+      "agent": "john",
+      "amount": 4
+    },
+    {
+      "step": 29,
+      "kind": "recover",
+      "agent": "t800",
+      "amount": 4
+    },
+    {
+      "step": 29,
+      "kind": "recover",
+      "agent": "t1000",
+      "amount": 4
+    },
+    {
+      "step": 29,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        9,
+        15
+      ],
+      "destination": [
+        8,
+        15
+      ]
+    },
+    {
+      "step": 30,
+      "kind": "attack",
+      "agent": "t800",
+      "target": "t1000",
+      "damage": 18
+    },
+    {
+      "step": 30,
+      "kind": "attack",
+      "agent": "t1000",
+      "target": "t800",
+      "damage": 12
+    },
+    {
+      "step": 30,
+      "kind": "damage",
+      "agent": "t800",
+      "amount": 12,
+      "source": "combat"
+    },
+    {
+      "step": 30,
+      "kind": "damage",
+      "agent": "t1000",
+      "amount": 18,
+      "source": "combat"
+    },
+    {
+      "step": 30,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        8,
+        15
+      ],
+      "destination": [
+        7,
+        15
+      ]
+    },
+    {
+      "step": 31,
+      "kind": "recover",
+      "agent": "t800",
+      "amount": 4
+    },
+    {
+      "step": 31,
+      "kind": "recover",
+      "agent": "t1000",
+      "amount": 4
+    },
+    {
+      "step": 31,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        7,
+        15
+      ],
+      "destination": [
+        6,
+        15
+      ]
+    },
+    {
+      "step": 32,
+      "kind": "attack",
+      "agent": "t800",
+      "target": "t1000",
+      "damage": 18
+    },
+    {
+      "step": 32,
+      "kind": "attack",
+      "agent": "t1000",
+      "target": "t800",
+      "damage": 12
+    },
+    {
+      "step": 32,
+      "kind": "damage",
+      "agent": "t800",
+      "amount": 12,
+      "source": "combat"
+    },
+    {
+      "step": 32,
+      "kind": "damage",
+      "agent": "t1000",
+      "amount": 18,
+      "source": "combat"
+    },
+    {
+      "step": 32,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        6,
+        15
+      ],
+      "destination": [
+        6,
+        16
+      ]
+    },
+    {
+      "step": 33,
+      "kind": "recover",
+      "agent": "john",
+      "amount": 4
+    },
+    {
+      "step": 33,
+      "kind": "recover",
+      "agent": "t800",
+      "amount": 4
+    },
+    {
+      "step": 33,
+      "kind": "recover",
+      "agent": "t1000",
+      "amount": 4
+    },
+    {
+      "step": 34,
+      "kind": "attack",
+      "agent": "t800",
+      "target": "t1000",
+      "damage": 18
+    },
+    {
+      "step": 34,
+      "kind": "attack",
+      "agent": "t1000",
+      "target": "t800",
+      "damage": 12
+    },
+    {
+      "step": 34,
+      "kind": "damage",
+      "agent": "t800",
+      "amount": 12,
+      "source": "combat"
+    },
+    {
+      "step": 34,
+      "kind": "damage",
+      "agent": "t1000",
+      "amount": 10,
+      "source": "combat"
+    },
+    {
+      "step": 34,
+      "kind": "eliminated",
+      "agent": "t1000"
+    },
+    {
+      "step": 34,
+      "kind": "move",
+      "agent": "john",
+      "origin": [
+        6,
+        16
+      ],
+      "destination": [
+        6,
+        17
+      ]
+    },
+    {
+      "step": 34,
+      "kind": "outcome",
+      "outcome": "adversary_eliminated"
+    }
+  ]
+}

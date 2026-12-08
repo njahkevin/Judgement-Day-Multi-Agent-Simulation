@@ -1,0 +1,10 @@
+{
+  "final_tests_passed": 95,
+  "development_tests_passed": 2,
+  "final_project_verified_without_stages_folder": true,
+  "seed42_advanced_and_baseline_summaries_unchanged": true,
+  "fresh_experiment_runs": 4,
+  "historical_evaluation_files_unchanged": true,
+  "python_version": "3.10.7",
+  "report_docs_folder_present_at_reorganisation": false
+}

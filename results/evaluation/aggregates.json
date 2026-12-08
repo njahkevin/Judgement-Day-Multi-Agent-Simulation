@@ -1,0 +1,488 @@
+[
+  {
+    "configuration": "long_detection",
+    "escape_ci95": [
+      0.03154951408859297,
+      0.18838246918342832
+    ],
+    "escape_rate": 0.08,
+    "mean_john_damage": 1.44,
+    "mean_john_distance": 22.66,
+    "mean_john_health": 98.56,
+    "mean_steps": 25.04,
+    "outcomes": {
+      "adversary_eliminated": 46,
+      "escaped": 4,
+      "john_eliminated": 0,
+      "timeout": 0
+    },
+    "runs": 50,
+    "runs_with_guardian_attack": 46,
+    "scenario": "corridors",
+    "success_ci95": [
+      0.9286524008666414,
+      1
+    ],
+    "success_rate": 1.0,
+    "successes": 50
+  },
+  {
+    "configuration": "no_line_of_sight",
+    "escape_ci95": [
+      0.011038884327619819,
+      0.13460090687507018
+    ],
+    "escape_rate": 0.04,
+    "mean_john_damage": 1.68,
+    "mean_john_distance": 22.08,
+    "mean_john_health": 98.32,
+    "mean_steps": 24.32,
+    "outcomes": {
+      "adversary_eliminated": 48,
+      "escaped": 2,
+      "john_eliminated": 0,
+      "timeout": 0
+    },
+    "runs": 50,
+    "runs_with_guardian_attack": 48,
+    "scenario": "corridors",
+    "success_ci95": [
+      0.9286524008666414,
+      1
+    ],
+    "success_rate": 1.0,
+    "successes": 50
+  },
+  {
+    "configuration": "reactive_guardian",
+    "escape_ci95": [
+      0.09770192670234176,
+      0.30796053674300783
+    ],
+    "escape_rate": 0.18,
+    "mean_john_damage": 2.04,
+    "mean_john_distance": 27.42,
+    "mean_john_health": 97.96,
+    "mean_steps": 30.9,
+    "outcomes": {
+      "adversary_eliminated": 41,
+      "escaped": 9,
+      "john_eliminated": 0,
+      "timeout": 0
+    },
+    "runs": 50,
+    "runs_with_guardian_attack": 41,
+    "scenario": "corridors",
+    "success_ci95": [
+      0.9286524008666414,
+      1
+    ],
+    "success_rate": 1.0,
+    "successes": 50
+  },
+  {
+    "configuration": "reference",
+    "escape_ci95": [
+      0.011038884327619819,
+      0.13460090687507018
+    ],
+    "escape_rate": 0.04,
+    "mean_john_damage": 1.32,
+    "mean_john_distance": 21.48,
+    "mean_john_health": 98.68,
+    "mean_steps": 23.44,
+    "outcomes": {
+      "adversary_eliminated": 48,
+      "escaped": 2,
+      "john_eliminated": 0,
+      "timeout": 0
+    },
+    "runs": 50,
+    "runs_with_guardian_attack": 48,
+    "scenario": "corridors",
+    "success_ci95": [
+      0.9286524008666414,
+      1
+    ],
+    "success_rate": 1.0,
+    "successes": 50
+  },
+  {
+    "configuration": "short_detection",
+    "escape_ci95": [
+      0.04347576493189044,
+      0.21360231437479654
+    ],
+    "escape_rate": 0.1,
+    "mean_john_damage": 1.08,
+    "mean_john_distance": 21.38,
+    "mean_john_health": 98.92,
+    "mean_steps": 23.4,
+    "outcomes": {
+      "adversary_eliminated": 45,
+      "escaped": 5,
+      "john_eliminated": 0,
+      "timeout": 0
+    },
+    "runs": 50,
+    "runs_with_guardian_attack": 45,
+    "scenario": "corridors",
+    "success_ci95": [
+      0.9286524008666414,
+      1
+    ],
+    "success_rate": 1.0,
+    "successes": 50
+  },
+  {
+    "configuration": "terrain_routing",
+    "escape_ci95": [
+      0.011038884327619819,
+      0.13460090687507018
+    ],
+    "escape_rate": 0.04,
+    "mean_john_damage": 14.52,
+    "mean_john_distance": 20.2,
+    "mean_john_health": 85.48,
+    "mean_steps": 22.52,
+    "outcomes": {
+      "adversary_eliminated": 48,
+      "escaped": 2,
+      "john_eliminated": 0,
+      "timeout": 0
+    },
+    "runs": 50,
+    "runs_with_guardian_attack": 48,
+    "scenario": "corridors",
+    "success_ci95": [
+      0.9286524008666414,
+      1
+    ],
+    "success_rate": 1.0,
+    "successes": 50
+  },
+  {
+    "configuration": "long_detection",
+    "escape_ci95": [
+      0.03154951408859297,
+      0.18838246918342832
+    ],
+    "escape_rate": 0.08,
+    "mean_john_damage": 2.4,
+    "mean_john_distance": 22.52,
+    "mean_john_health": 97.6,
+    "mean_steps": 24.7,
+    "outcomes": {
+      "adversary_eliminated": 46,
+      "escaped": 4,
+      "john_eliminated": 0,
+      "timeout": 0
+    },
+    "runs": 50,
+    "runs_with_guardian_attack": 46,
+    "scenario": "open",
+    "success_ci95": [
+      0.9286524008666414,
+      1
+    ],
+    "success_rate": 1.0,
+    "successes": 50
+  },
+  {
+    "configuration": "no_line_of_sight",
+    "escape_ci95": [
+      0.03154951408859297,
+      0.18838246918342832
+    ],
+    "escape_rate": 0.08,
+    "mean_john_damage": 3.12,
+    "mean_john_distance": 23.5,
+    "mean_john_health": 96.88,
+    "mean_steps": 26.0,
+    "outcomes": {
+      "adversary_eliminated": 46,
+      "escaped": 4,
+      "john_eliminated": 0,
+      "timeout": 0
+    },
+    "runs": 50,
+    "runs_with_guardian_attack": 46,
+    "scenario": "open",
+    "success_ci95": [
+      0.9286524008666414,
+      1
+    ],
+    "success_rate": 1.0,
+    "successes": 50
+  },
+  {
+    "configuration": "reactive_guardian",
+    "escape_ci95": [
+      0.05617600150932277,
+      0.23804817383202986
+    ],
+    "escape_rate": 0.12,
+    "mean_john_damage": 6.36,
+    "mean_john_distance": 38.72,
+    "mean_john_health": 93.64,
+    "mean_steps": 45.04,
+    "outcomes": {
+      "adversary_eliminated": 43,
+      "escaped": 6,
+      "john_eliminated": 0,
+      "timeout": 1
+    },
+    "runs": 50,
+    "runs_with_guardian_attack": 41,
+    "scenario": "open",
+    "success_ci95": [
+      0.8950455641036219,
+      0.9964607407283539
+    ],
+    "success_rate": 0.98,
+    "successes": 49
+  },
+  {
+    "configuration": "reference",
+    "escape_ci95": [
+      0.03154951408859297,
+      0.18838246918342832
+    ],
+    "escape_rate": 0.08,
+    "mean_john_damage": 3.12,
+    "mean_john_distance": 23.5,
+    "mean_john_health": 96.88,
+    "mean_steps": 26.0,
+    "outcomes": {
+      "adversary_eliminated": 46,
+      "escaped": 4,
+      "john_eliminated": 0,
+      "timeout": 0
+    },
+    "runs": 50,
+    "runs_with_guardian_attack": 46,
+    "scenario": "open",
+    "success_ci95": [
+      0.9286524008666414,
+      1
+    ],
+    "success_rate": 1.0,
+    "successes": 50
+  },
+  {
+    "configuration": "short_detection",
+    "escape_ci95": [
+      0.0035392592716462293,
+      0.1049544358963781
+    ],
+    "escape_rate": 0.02,
+    "mean_john_damage": 3.68,
+    "mean_john_distance": 30.0,
+    "mean_john_health": 96.32,
+    "mean_steps": 34.46,
+    "outcomes": {
+      "adversary_eliminated": 48,
+      "escaped": 1,
+      "john_eliminated": 1,
+      "timeout": 0
+    },
+    "runs": 50,
+    "runs_with_guardian_attack": 48,
+    "scenario": "open",
+    "success_ci95": [
+      0.8950455641036219,
+      0.9964607407283539
+    ],
+    "success_rate": 0.98,
+    "successes": 49
+  },
+  {
+    "configuration": "terrain_routing",
+    "escape_ci95": [
+      0.08337420678033407,
+      0.28514216063034986
+    ],
+    "escape_rate": 0.16,
+    "mean_john_damage": 33.12,
+    "mean_john_distance": 16.84,
+    "mean_john_health": 66.88,
+    "mean_steps": 19.58,
+    "outcomes": {
+      "adversary_eliminated": 39,
+      "escaped": 8,
+      "john_eliminated": 3,
+      "timeout": 0
+    },
+    "runs": 50,
+    "runs_with_guardian_attack": 40,
+    "scenario": "open",
+    "success_ci95": [
+      0.8378290831116182,
+      0.979385029651026
+    ],
+    "success_rate": 0.94,
+    "successes": 47
+  },
+  {
+    "configuration": "long_detection",
+    "escape_ci95": [
+      0.27608389730256544,
+      0.5381856225241063
+    ],
+    "escape_rate": 0.4,
+    "mean_john_damage": 7.04,
+    "mean_john_distance": 37.96,
+    "mean_john_health": 92.96,
+    "mean_steps": 45.26,
+    "outcomes": {
+      "adversary_eliminated": 29,
+      "escaped": 20,
+      "john_eliminated": 1,
+      "timeout": 0
+    },
+    "runs": 50,
+    "runs_with_guardian_attack": 29,
+    "scenario": "standard",
+    "success_ci95": [
+      0.8950455641036219,
+      0.9964607407283539
+    ],
+    "success_rate": 0.98,
+    "successes": 49
+  },
+  {
+    "configuration": "no_line_of_sight",
+    "escape_ci95": [
+      0.08337420678033407,
+      0.28514216063034986
+    ],
+    "escape_rate": 0.16,
+    "mean_john_damage": 10.4,
+    "mean_john_distance": 30.56,
+    "mean_john_health": 89.6,
+    "mean_steps": 36.92,
+    "outcomes": {
+      "adversary_eliminated": 38,
+      "escaped": 8,
+      "john_eliminated": 4,
+      "timeout": 0
+    },
+    "runs": 50,
+    "runs_with_guardian_attack": 39,
+    "scenario": "standard",
+    "success_ci95": [
+      0.8116175308165717,
+      0.968450485911407
+    ],
+    "success_rate": 0.92,
+    "successes": 46
+  },
+  {
+    "configuration": "reactive_guardian",
+    "escape_ci95": [
+      0.27608389730256544,
+      0.5381856225241063
+    ],
+    "escape_rate": 0.4,
+    "mean_john_damage": 5.16,
+    "mean_john_distance": 38.22,
+    "mean_john_health": 94.84,
+    "mean_steps": 45.24,
+    "outcomes": {
+      "adversary_eliminated": 30,
+      "escaped": 20,
+      "john_eliminated": 0,
+      "timeout": 0
+    },
+    "runs": 50,
+    "runs_with_guardian_attack": 30,
+    "scenario": "standard",
+    "success_ci95": [
+      0.9286524008666414,
+      1
+    ],
+    "success_rate": 1.0,
+    "successes": 50
+  },
+  {
+    "configuration": "reference",
+    "escape_ci95": [
+      0.27608389730256544,
+      0.5381856225241063
+    ],
+    "escape_rate": 0.4,
+    "mean_john_damage": 7.04,
+    "mean_john_distance": 37.96,
+    "mean_john_health": 92.96,
+    "mean_steps": 45.26,
+    "outcomes": {
+      "adversary_eliminated": 29,
+      "escaped": 20,
+      "john_eliminated": 1,
+      "timeout": 0
+    },
+    "runs": 50,
+    "runs_with_guardian_attack": 29,
+    "scenario": "standard",
+    "success_ci95": [
+      0.8950455641036219,
+      0.9964607407283539
+    ],
+    "success_rate": 0.98,
+    "successes": 49
+  },
+  {
+    "configuration": "short_detection",
+    "escape_ci95": [
+      0.2413874965184674,
+      0.498589831238873
+    ],
+    "escape_rate": 0.36,
+    "mean_john_damage": 6.44,
+    "mean_john_distance": 40.68,
+    "mean_john_health": 93.56,
+    "mean_steps": 48.62,
+    "outcomes": {
+      "adversary_eliminated": 30,
+      "escaped": 18,
+      "john_eliminated": 1,
+      "timeout": 1
+    },
+    "runs": 50,
+    "runs_with_guardian_attack": 30,
+    "scenario": "standard",
+    "success_ci95": [
+      0.8653990931249298,
+      0.9889611156723801
+    ],
+    "success_rate": 0.96,
+    "successes": 48
+  },
+  {
+    "configuration": "terrain_routing",
+    "escape_ci95": [
+      0.1124375001577611,
+      0.33037105932225413
+    ],
+    "escape_rate": 0.2,
+    "mean_john_damage": 5.76,
+    "mean_john_distance": 31.6,
+    "mean_john_health": 94.24,
+    "mean_steps": 37.14,
+    "outcomes": {
+      "adversary_eliminated": 40,
+      "escaped": 10,
+      "john_eliminated": 0,
+      "timeout": 0
+    },
+    "runs": 50,
+    "runs_with_guardian_attack": 40,
+    "scenario": "standard",
+    "success_ci95": [
+      0.9286524008666414,
+      1
+    ],
+    "success_rate": 1.0,
+    "successes": 50
+  }
+]

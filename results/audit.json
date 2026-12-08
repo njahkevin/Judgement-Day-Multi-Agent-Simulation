@@ -1,0 +1,11 @@
+{
+  "decision_records": 87546,
+  "event_records": 97744,
+  "logged_john_damage_matches_every_csv_row": true,
+  "manifest_hashes_valid": true,
+  "matched_scenario_seed_cases": 150,
+  "one_matching_outcome_event_per_run": true,
+  "open_map_visibility_negative_control": "all 50 paired metric rows identical",
+  "resources_positions_movement_and_memory_valid": true,
+  "runs": 900
+}
